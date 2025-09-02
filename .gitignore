@@ -1,0 +1,19 @@
+# Ignore dataset and model artifacts
+*.csv
+*.pkl
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore IDE settings
+.idea/
+.vscode/
+
+# Ignore Docker build artifacts
+*.log
+*.out
+
